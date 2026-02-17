@@ -1,0 +1,6 @@
+{
+  "timestamp": "20260216_181636",
+  "accuracy": 0.41,
+  "model_type": "RandomForestClassifier",
+  "n_features": 28
+}
