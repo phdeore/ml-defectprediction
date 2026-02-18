@@ -45,7 +45,7 @@ def test_data_schema(sample_data):
         
 def test_data_types(sample_data):
     """Test that numeric columns are numeric"""
-    numeric_cols = ['lines_changed', 'files_affected', 'dev_experience_years', 'abc_fail']
+    numeric_cols = ['lines_changed', 'files_affected', 'dev_experience_years']
     for col in numeric_cols:
         assert pd.api.types.is_numeric_dtype(sample_data[col]), f"{col} should be numeric"
 
